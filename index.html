@@ -5,193 +5,126 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — Runevale Idle</title>
 <meta name="description" content="Privacy policy for the Runevale Idle Android game.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#0B1512;
-    --paper:#F7F8F6;
-    --text:#1B211E;
-    --muted:#5C6660;
-    --brass:#A67C2E;
-    --rule:#DFE3DE;
-    --measure:34rem;
+    --bg:#0A0914; --surface:#17152A; --border:#403764; --divider:#302A49;
+    --text:#F1E9D2; --muted:#B6AECF; --accent:#5BB8BE; --gold:#D8B45A;
   }
   *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
   body{
-    margin:0;
-    background:var(--paper);
-    color:var(--text);
-    font-family:"Public Sans",system-ui,-apple-system,sans-serif;
-    font-size:17px;
-    line-height:1.65;
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.7; font-size:16px;
   }
-  .band{
-    background:var(--ink);
-    color:#EDF1EC;
-    padding:3.2rem 1.5rem 2.6rem;
-  }
-  .wrap{max-width:var(--measure);margin:0 auto}
-  .eyebrow{
-    font-size:.72rem;
-    letter-spacing:.18em;
-    text-transform:uppercase;
-    color:var(--brass);
-    font-weight:600;
-    margin:0 0 .7rem;
-  }
-  h1{
-    font-family:"Spectral",Georgia,serif;
-    font-weight:600;
-    font-size:2.1rem;
-    line-height:1.15;
-    margin:0 0 .6rem;
-    letter-spacing:-.01em;
-  }
-  .band p{color:#A9B4AD;margin:0;font-size:.95rem}
-  main{padding:0 1.5rem 4rem}
-  /* The summary panel is the one piece of emphasis on the page: the three
-     statements a reader actually came here to check, before the full text. */
-  .summary{
-    max-width:var(--measure);
-    margin:-1.6rem auto 3rem;
-    background:#fff;
-    border:1px solid var(--rule);
-    border-left:3px solid var(--brass);
-    padding:1.5rem 1.6rem .4rem;
-  }
-  .summary h2{
-    font-family:"Public Sans",sans-serif;
-    font-size:.72rem;
-    letter-spacing:.16em;
-    text-transform:uppercase;
-    color:var(--muted);
-    font-weight:600;
-    margin:0 0 1rem;
-  }
-  .summary ul{list-style:none;margin:0;padding:0}
-  .summary li{
-    display:flex;
-    gap:.85rem;
-    align-items:flex-start;
-    padding-bottom:1.1rem;
-  }
-  .mark{
-    color:var(--brass);
-    font-family:"Spectral",serif;
-    font-size:1.15rem;
-    line-height:1.4;
-    flex:none;
-  }
-  h2{
-    font-family:"Spectral",Georgia,serif;
-    font-weight:600;
-    font-size:1.3rem;
-    margin:2.8rem 0 .7rem;
-    letter-spacing:-.005em;
-  }
-  section{max-width:var(--measure);margin:0 auto}
-  section:first-of-type h2{margin-top:0}
-  p{margin:0 0 1.05rem}
-  ul.body{margin:0 0 1.05rem;padding-left:1.15rem}
-  ul.body li{margin-bottom:.45rem}
-  a{color:var(--brass);text-underline-offset:3px}
-  a:focus-visible,summary:focus-visible{
-    outline:2px solid var(--brass);
-    outline-offset:3px;
-  }
-  hr{border:0;border-top:1px solid var(--rule);margin:3rem 0}
-  footer{
-    max-width:var(--measure);
-    margin:0 auto;
-    color:var(--muted);
-    font-size:.85rem;
-    border-top:1px solid var(--rule);
-    padding-top:1.4rem;
-  }
-  @media(max-width:480px){
-    body{font-size:16px}
-    h1{font-size:1.65rem}
-    .band{padding:2.4rem 1.25rem 2.2rem}
-    main{padding:0 1.25rem 3rem}
-  }
+  .wrap{max-width:720px; margin:0 auto; padding:32px 20px 64px}
+  .brand{color:var(--accent); font-size:13px; letter-spacing:.08em; text-transform:uppercase; margin:0 0 28px}
+  h1{font-size:30px; font-weight:600; margin:0 0 6px; color:var(--text)}
+  .updated{color:var(--muted); font-size:13px; margin:0 0 32px}
+  h2{font-size:19px; font-weight:600; margin:36px 0 10px; color:var(--accent)}
+  h3{font-size:15px; font-weight:600; margin:22px 0 6px; color:var(--text)}
+  p{margin:0 0 14px}
+  a{color:var(--accent)}
+  .short{background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin:0 0 8px}
+  .short h2{margin-top:0}
+  ul{margin:0 0 14px; padding-left:0; list-style:none}
+  ul li{position:relative; padding-left:22px; margin-bottom:8px}
+  ul li::before{content:"\2727"; position:absolute; left:0; color:var(--accent)}
+  .path{color:var(--gold); font-weight:600}
+  hr{border:0; border-top:1px solid var(--divider); margin:40px 0 20px}
+  footer{color:var(--muted); font-size:13px}
+  @media (max-width:520px){ h1{font-size:25px} .wrap{padding:24px 16px 48px} }
 </style>
 </head>
 <body>
+<div class="wrap">
 
-<div class="band">
-  <div class="wrap">
-    <p class="eyebrow">Runevale Idle</p>
-    <h1>Privacy Policy</h1>
-    <p>Last updated: 12 August 2026</p>
-  </div>
+<p class="brand">Runevale Idle</p>
+
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated: 21 August 2026</p>
+
+<div class="short">
+<h2>In short</h2>
+<ul>
+  <li>Runevale Idle is offline by default. Cloud backup is optional and off until you turn it on.</li>
+  <li>If you never sign in, no account exists and nothing about you is collected or transmitted.</li>
+  <li>If you do sign in, your email address and a copy of your game save are stored so your character survives losing your phone.</li>
+  <li>No ads, no analytics, no tracking, and nothing is ever sold or shared.</li>
+</ul>
 </div>
 
-<main>
+<h2>Who this is from</h2>
+<p>Runevale Idle is an idle role-playing game for Android, developed and published by Mantiska. This policy explains how the app handles information. It applies to the Runevale Idle Android application only.</p>
 
-  <div class="summary">
-    <h2>In short</h2>
-    <ul>
-      <li><span class="mark">&#10023;</span><span>Runevale Idle does not collect, transmit, or store any personal information.</span></li>
-      <li><span class="mark">&#10023;</span><span>The app requests no permissions and has no internet access.</span></li>
-      <li><span class="mark">&#10023;</span><span>Your save file stays on your own device.</span></li>
-    </ul>
-  </div>
+<h2>Information the app collects</h2>
+<p><strong>If you do not sign in: none.</strong></p>
+<p>The game is fully playable this way, and it is the default. Runevale Idle does not ask for your name, email address, phone number, location, contacts, or photos. There is no account and no profile unless you choose to create one.</p>
+<p><strong>If you sign in for cloud backup</strong>, the app receives from your Google account:</p>
+<ul>
+  <li>Your email address</li>
+  <li>Your Google account identifier</li>
+  <li>Your display name and profile picture, if your Google account has them</li>
+</ul>
+<p>It also stores a copy of your game save: your character's levels, experience, gold, inventory, equipment, quest and collection progress, and settings. It contains nothing about you personally beyond what you have done in the game.</p>
+<p>There is no analytics service, no advertising network, and no third-party tracking software in the app, whether you sign in or not.</p>
 
-  <section>
-    <h2>Who this is from</h2>
-    <p>Runevale Idle is an offline idle role-playing game for Android, developed and published by Mantiska. This policy explains how the app handles information. It applies to the Runevale Idle Android application only.</p>
-  </section>
+<h2>Optional cloud backup</h2>
+<p>Cloud backup exists so that your character survives uninstalling the game, switching phone, or losing your device. It is switched off until you choose to sign in, and the game does not ask you to.</p>
 
-  <section>
-    <h2>Information the app collects</h2>
-    <p>None.</p>
-    <p>Runevale Idle does not ask for your name, email address, phone number, location, contacts, photos, or any other personal information. There is no account, no sign-in, and no user profile.</p>
-    <p>The app declares no Android permissions of any kind. It has no internet permission, which means it is technically incapable of sending information anywhere, to the developer or to anyone else. There is no analytics service, no advertising network, and no third-party tracking software in the app.</p>
-  </section>
+<h3>Why your email address is needed</h3>
+<p>It identifies which backup is yours, so that signing in on a new phone returns your character rather than someone else's. That is the only thing it is used for. It is not used to contact you, and there is no mailing list.</p>
 
-  <section>
-    <h2>Where your game progress is stored</h2>
-    <p>Your progress — your character, skills, inventory and settings — is written to a save file in the app's private storage area on your device. Other apps cannot read it. It is not uploaded anywhere by the game.</p>
-    <p>Uninstalling the app removes this data from your device.</p>
-  </section>
+<h3>Where it is stored</h3>
+<p>In Google Cloud Firestore in the europe-north1 region (Finland), inside the European Union. It is encrypted in transit and encrypted at rest by Google. Google Firebase acts as the data processor and its handling is governed by <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
 
-  <section>
-    <h2>Android backup</h2>
-    <p>Android includes a system-level backup feature that can copy app data to your own Google Drive account so that your progress returns if you reinstall the app or set up a new phone. Runevale Idle participates in this standard feature.</p>
-    <p>This backup is performed by Android itself, not by the app. The data goes to a private area of your personal Google account, is not visible to the developer, and is covered by <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>. You can turn Android backup on or off in your device settings.</p>
-  </section>
+<h3>Who can read it</h3>
+<p>Only your own signed-in account. This is enforced by server-side rules, not only by the app, so nobody else playing the game can reach your backup.</p>
 
-  <section>
-    <h2>Google Play</h2>
-    <p>Runevale Idle is distributed through Google Play. Google collects certain information about app installations, and may collect crash reports, independently of this app and under its own privacy policy. The developer may see aggregate statistics such as install counts and anonymous crash reports through the Google Play Console, but cannot identify individual players from them.</p>
-  </section>
+<h3>How long it is kept</h3>
+<p>For as long as your account exists, so that it is there when you need it. It is overwritten each time the game backs up.</p>
+<p>Your data is never sold, rented, or shared. It is not used for advertising and it is not used to build a profile of you.</p>
 
-  <section>
-    <h2>Children</h2>
-    <p>Runevale Idle does not knowingly collect information from anyone, including children. Because the app collects no data at all, there is nothing about a child user for the developer to receive, store, or disclose.</p>
-  </section>
+<h2>Deleting your data</h2>
+<p>You can delete your cloud backup at any time, permanently and immediately, from inside the game:</p>
+<p class="path">Settings → Cloud backup → Delete cloud backup</p>
+<p>This removes the stored copy and leaves the character on your device untouched. It cannot be undone, so export your save first if you want to keep it (Settings → Save data → Export save to file).</p>
+<p>Signing out is not the same as deleting — signing out leaves your backup in place so you can sign back in later.</p>
+<p>If you cannot open the game, email <a href="mailto:runevale.support@gmail.com">runevale.support@gmail.com</a> with the subject <strong>Account deletion</strong>, from the Google account you signed in with. Requests are handled within 30 days. Full instructions are on the <a href="delete-account.html">account deletion page</a>.</p>
 
-  <section>
-    <h2>Changes to this policy</h2>
-    <p>Features that would change this — for example optional cloud saves, online leaderboards, or player profiles — are not currently part of the app. If any of them are added in a future version, this policy will be updated before that version is released, the date at the top will change, and the app's Data safety information on Google Play will be updated to match.</p>
-    <p>Any such feature would be described here in plain terms: what is stored, why, and whether it is optional.</p>
-  </section>
+<h2>Your rights</h2>
+<p>If you are in the EU or UK, the GDPR gives you the right to access your data, correct it, delete it, export it, and object to how it is processed. The lawful basis for this processing is your consent, given by choosing to sign in and withdrawn at any time by deleting your cloud backup.</p>
+<p>Two of these you can exercise yourself, without contacting anyone:</p>
+<ul>
+  <li><strong>Export</strong> — Settings → Save data → Export save to file gives you your complete save as a file you can keep.</li>
+  <li><strong>Delete</strong> — Settings → Cloud backup → Delete cloud backup.</li>
+</ul>
+<p>For anything else, email <a href="mailto:runevale.support@gmail.com">runevale.support@gmail.com</a>.</p>
 
-  <section>
-    <h2>Contact</h2>
-    <p>Questions about this policy or about how the app handles data can be sent to <a href="mailto:runevale.support@gmail.com">runevale.support@gmail.com</a>.</p>
-  </section>
+<h2>Where your game progress is stored on the device</h2>
+<p>Your progress is written to a save file in the app's private storage area on your device. Other apps cannot read it. Uninstalling the app removes this data from your device.</p>
+<p>If you have signed in for cloud backup, a copy also exists on the server as described above, and uninstalling the app does not remove that copy — deleting it is a separate action, described in "Deleting your data".</p>
 
-  <hr>
+<h2>Android backup</h2>
+<p>Android includes a system-level backup feature that can copy app data to your own Google Drive account so that your progress returns if you reinstall the app or set up a new phone. Runevale Idle participates in this standard feature.</p>
+<p>This backup is performed by Android itself, not by the app. The data goes to a private area of your personal Google account, is not visible to the developer, and is covered by <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. You can turn Android backup on or off in your device settings.</p>
 
-  <footer>
-    <p>Runevale Idle &middot; Privacy Policy &middot; Effective 12 August 2026</p>
-  </footer>
+<h2>Google Play</h2>
+<p>Runevale Idle is distributed through Google Play. Google collects certain information about app installations, and may collect crash reports, independently of this app and under its own privacy policy. The developer may see aggregate statistics such as install counts and anonymous crash reports through the Google Play Console, but cannot identify individual players from them.</p>
 
-</main>
+<h2>Children</h2>
+<p>Runevale Idle is not directed at children under 13, or under 16 in countries where local law sets that age, and we do not knowingly collect data from children in that group.</p>
+<p>The game itself can be played with no data collected at all. If a child has signed in for cloud backup, email <a href="mailto:runevale.support@gmail.com">runevale.support@gmail.com</a> and the account and all its data will be deleted.</p>
 
+<h2>Changes to this policy</h2>
+<p>This policy will be updated before any version that changes what is stored is released, the date at the top will change, and the app's Data safety information on Google Play will be updated to match. Significant changes are also noted in the game's patch notes.</p>
+<p>Features that are not currently part of the app — online leaderboards, public player profiles, guilds — would each be described here in plain terms before they ship: what is stored, why, and whether it is optional.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or about how the app handles data can be sent to <a href="mailto:runevale.support@gmail.com">runevale.support@gmail.com</a>.</p>
+
+<hr>
+<footer>Runevale Idle · Privacy Policy · Effective 21 August 2026</footer>
+
+</div>
 </body>
 </html>
